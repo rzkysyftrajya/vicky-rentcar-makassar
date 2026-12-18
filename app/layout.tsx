@@ -49,6 +49,15 @@ export default function RootLayout({
   return (
     <html lang="id">
       <head>
+
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5J5BK8HN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+        
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
