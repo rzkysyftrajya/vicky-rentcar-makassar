@@ -70,6 +70,9 @@ export default function RootLayout({
         />
       </head>
       <body>
+        {children}
+        <RevealObserver />
+        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
